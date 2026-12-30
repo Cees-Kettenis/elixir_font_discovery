@@ -11,6 +11,7 @@ defmodule ElixirFontDiscovery.Native do
     base_url: "#{github_url}/releases/download/v#{version}",
     force_build: System.get_env("ELIXIR_FONT_DISCOVERY_BUILD") in ["1", "true"],
     version: version,
+    nif_versions: ["2.15"],
     targets: ~w(
       aarch64-apple-darwin
       aarch64-unknown-linux-gnu

@@ -3,8 +3,8 @@ defmodule ElixirFontDiscovery do
   Resolves installed font families through the host operating system.
 
   Linux uses Fontconfig, macOS uses CoreText, and Windows uses DirectWrite.
-  Published releases download a verified precompiled native library, so callers
-  do not need Rust or a native compiler.
+  On supported targets, the package downloads a verified precompiled native
+  library, so callers do not need Rust or a native compiler.
   """
 
   alias ElixirFontDiscovery.Adapter

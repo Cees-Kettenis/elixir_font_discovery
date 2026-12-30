@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 - 2026-12-30
+
+- Updated the native crate to Rustler 0.38.0. Source builds require Rust 1.91 or later.
+- Allowed the optional Mix dependency on Rustler from 0.36.2 through 0.38.x so applications can share it with `resvg`.
+
 ## 0.2.0 - 2026-08-29
 
 - Resolved `system-ui` through platform user-interface font families before falling back to the generic sans-serif family.

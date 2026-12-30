@@ -1,7 +1,7 @@
 defmodule ElixirFontDiscovery.MixProject do
   use Mix.Project
 
-  @version "0.2.0"
+  @version "0.2.1"
   @source_url "https://github.com/Cees-Kettenis/elixir_font_discovery"
 
   def project do
@@ -28,7 +28,7 @@ defmodule ElixirFontDiscovery.MixProject do
   defp deps do
     [
       {:rustler_precompiled, ">= 0.8.1 and < 1.0.0"},
-      {:rustler, "~> 0.36.2", optional: true},
+      {:rustler, ">= 0.36.2 and < 0.39.0", optional: true},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
       {:ex_doc, "~> 0.38", only: :dev, runtime: false}
     ]

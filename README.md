@@ -6,8 +6,6 @@ system and returns standalone OpenType or TrueType font bytes.
 - Linux uses Fontconfig.
 - macOS uses CoreText.
 - Windows uses DirectWrite.
-- Published releases use verified precompiled NIFs. Applications that depend
-  on the library do not need Rust or a native compiler.
 
 ## Installation
 
@@ -16,10 +14,15 @@ Add `elixir_font_discovery` to your dependencies:
 ```elixir
 def deps do
   [
-    {:elixir_font_discovery, "~> 0.2.0"}
+    {:elixir_font_discovery, "~> 0.2.1"}
   ]
 end
 ```
+
+The package requires Elixir 1.19 or later. It downloads a verified NIF 2.15
+binary for Linux with glibc and macOS on x86_64 or ARM64, and for Windows on
+x86_64 with GNU or MSVC. These builds need no Rust toolchain. Linux needs
+Fontconfig, FreeType and installed fonts at runtime.
 
 ## Usage
 
@@ -57,21 +60,22 @@ The returned data always describes a static font face. Variable OpenType fonts
 return `{:error, :unsupported_font}` because copying their underlying file does
 not apply the variation coordinates selected by the operating system.
 
-## Developing the native adapter
+## Building from source
 
-Library users do not need Rust. Maintainers working on the native adapter can
-force a local source build:
+Source builds require Rust 1.91 or later. Linux also needs a C toolchain,
+pkg-config and the Fontconfig and FreeType development headers.
+
+There are no precompiled musl binaries. We tested a source build on Alpine
+3.24 x86_64 with Alpine's Rust packages. To build from source in an application,
+add `{:rustler, "~> 0.38.0"}` to its dependencies and set
+`ELIXIR_FONT_DISCOVERY_BUILD=true` before compiling.
+
+To run the tests from this repository:
 
 ```sh
 mise install
 ELIXIR_FONT_DISCOVERY_BUILD=true mix deps.get
 ELIXIR_FONT_DISCOVERY_BUILD=true mix test
-```
-
-The Rust crate requires Rust 1.77 or newer. Linux source builds also require
-Fontconfig and FreeType development headers.
-
-```sh
 cargo test --manifest-path native/elixir_font_discovery/Cargo.toml
 cargo fmt --manifest-path native/elixir_font_discovery/Cargo.toml -- --check
 cargo clippy --manifest-path native/elixir_font_discovery/Cargo.toml --all-targets -- -D warnings
