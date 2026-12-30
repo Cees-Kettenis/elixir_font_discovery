@@ -1,8 +1,8 @@
 %{
-  "elixir_font_discovery-v0.2.0-nif-2.15-x86_64-pc-windows-gnu.dll.tar.gz" => "sha256:8dc635cb8e0d5805519800650753a1523abbdccc0f1fa29fd27854fce8f9cf2d",
-  "elixir_font_discovery-v0.2.0-nif-2.15-x86_64-pc-windows-msvc.dll.tar.gz" => "sha256:a85827008dd7c24958e2f4f062384011ac9ecf5ab17ca421884fbad4638f21fd",
-  "libelixir_font_discovery-v0.2.0-nif-2.15-aarch64-apple-darwin.so.tar.gz" => "sha256:48fbe21fa3604687596a8a5c286c7dd74b5458a4cfda108d981f0c0f08bd7046",
-  "libelixir_font_discovery-v0.2.0-nif-2.15-aarch64-unknown-linux-gnu.so.tar.gz" => "sha256:73adaadd32b32b48d9a54017666573ae8bae798acd9f75288eb4a2f2bf5e4a26",
-  "libelixir_font_discovery-v0.2.0-nif-2.15-x86_64-apple-darwin.so.tar.gz" => "sha256:ced79663262c233ca3c5dc85439daad3081e1e68399d480783fc7d27bf7880e5",
-  "libelixir_font_discovery-v0.2.0-nif-2.15-x86_64-unknown-linux-gnu.so.tar.gz" => "sha256:44e32587700c3ee879c4f1f0cf4faf4914c2042daf4e0e28d6b3adb700ab097e",
+  "elixir_font_discovery-v0.2.1-nif-2.15-x86_64-pc-windows-gnu.dll.tar.gz" => "sha256:99dd0586fdd0f7893e725f0b5237b686f5e485f611b70c97998fa70b76456c9a",
+  "elixir_font_discovery-v0.2.1-nif-2.15-x86_64-pc-windows-msvc.dll.tar.gz" => "sha256:7bfa2471def9a58f2a474223dc3d806c4719a35615365bf2098d16fcebef18a8",
+  "libelixir_font_discovery-v0.2.1-nif-2.15-aarch64-apple-darwin.so.tar.gz" => "sha256:8d39b01ede7a4dacc21b038423ba25bd3efeb22b6c1c4e75dd5c8e4c965c675a",
+  "libelixir_font_discovery-v0.2.1-nif-2.15-aarch64-unknown-linux-gnu.so.tar.gz" => "sha256:bdae57adfb1890f61c1a0c37ed2ae9a6dc4a7611714b38419ce99bde02dbb036",
+  "libelixir_font_discovery-v0.2.1-nif-2.15-x86_64-apple-darwin.so.tar.gz" => "sha256:14bc18cbb85496c1f1d8f5ba3b09d3d623a5eed81e3a4ff236793755f7b9f167",
+  "libelixir_font_discovery-v0.2.1-nif-2.15-x86_64-unknown-linux-gnu.so.tar.gz" => "sha256:a157f74c3e75ce7798c2ec1769e56e9c8d759e81c6160f0ef20f3986ab4cd360",
 }
